@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="PT-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <title>La Casa de Papel - O grande golpe</title>
+    <style>
+        body{
+            margin: 0;
+            font-family: Arial,sans-serif;
+            background-color: #111;
+            color: white;
+        }
+
+        .hero{
+            width: 100%;
+            min-height: 100vh;
+            height: 100dvh;
+            position: relative;
+            background: url(https://s2.glbimg.com/bybsqIjj2DRAzl_K9o2Oh9-5JAU=/640x424/top/i.glbimg.com/og/ig/infoglobo/f/original/2021/08/27/02112359593116.jpg)
+            no-repeat center center/cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+
+        .overlay{
+            background: rgba(0, 0, 0, 0.7);
+            width: 100%;
+            height: 100%;
+            position: absolute;
+            top: 0;
+            left: 0;
+        }
+
+        .hero-content{
+            position: relative;
+            z-index: 2;
+        }
+        .btn-red{
+            background-color: #c8102e;
+            color: white;
+            border: none;
+        }
+        .btn-red:hover{
+            background-color: #a50d25;
+        }
+    </style>
+</head>
+<body>
+    <!-- navbar -->
+     <nav class="navbar navbar-expand-lg bg-dark navbar-dark">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">La Casa de Papel</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="menu">
+      <ul class="navbar-nav ms-auto">
+       <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+       <li class="nav-item"><a class="nav-link" href="#sinopse">Sinopse</a></li>
+       <li class="nav-item"><a class="nav-link" href="#elenco">Elenco</a></li>
+       <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<!-- hero -->
+<section class="hero">
+    <div class="overlay"></div>
+    <div class="hero-content">        
+        <h1 class="display-3">O Plano Perfeito</h1>
+        <p class="lead">Um assalto. Uma mente genial. Nenhum erro permitido</p>
+        <a href="#" class="btn btn-red btn-lg">Assistir o Trailer</a>
+    </div>
+</section>
+
+<!-- Sobre -->
+ <section id="sobre" class="py-5 text-center">
+    <div class="container">
+        <h2 class="mb-4">Sobre a Série</h2>
+        <p>
+            Um grupo de criminosos liderados pelo professor executa o maior assalto 
+            da história. Cada detalhe é calculado. Assim, o plano desafia a polícia
+            e o sistema.
+        </p>
+    </div>
+ </section>
+
+ <!-- Sinopse -->
+  <section id="sinopse" class="py-5 bg-dark text-center">
+    <div class="container">
+        <h2 class="mb-4">Sinopse</h2>
+        <p>
+            O Professor recruta especialistas para um plano ousado.
+            No entanto, imprevistos colocam tudo em risco. 
+            Assim, tensão e estratégia dominam cada momento.
+        </p>
+    </div>
+  </section>
+
+  <section id="elenco" class="py-5 text-center">
+    <div class="container">
+        <h2 class="mb-4">Personagens</h2>
+        <div class="row">
+            <div class="col-md-4">
+                <div class="card bg-dark text-white">
+                    <div class="card-body">
+                        <h5>O Professor</h5>
+                        <p>O cérebro do plano</p>
+                    </div>
+                </div>
+            </div>
+             <div class="col-md-4">
+                <div class="card bg-dark text-white">
+                    <div class="card-body">
+                        <h5>Tóquio</h5>
+                        <p>A narradora da história</p>
+                    </div>
+                </div>
+            </div>
+    <div class="col-md-4">
+                <div class="card bg-dark text-white">
+                    <div class="card-body">
+                        <h5>Berlim</h5>
+                        <p>O estrategista imprevisível</p>
+                    </div>
+                </div>
+    </div>        
+    </div>
+        
+    </div>
+   
+
+  </section>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>  
+</body>
+</html>
